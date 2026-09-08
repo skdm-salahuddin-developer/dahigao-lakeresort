@@ -1,3 +1,12 @@
-# https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow:
+Allow: /
+Allow: /best-beach-resort
+Allow: /best-resort
+Allow: /best-resort-near-nagaon-beach
+Allow: /resort-in-alibaug
+Allow: /best-villa-in-alibaug
+
+Disallow: /resorts-in-alibaug-near-beach	
+
+Allow: /sitemap.xml
+Sitemap:https://seasightresort.com/robots.txt

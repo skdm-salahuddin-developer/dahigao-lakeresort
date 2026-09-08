@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Allow: /best-lake-resort-karjat
+Allow: /resort-karjat
+Allow: /resort-restaurant-karjat
+Allow: /lake-view-resort-karjat
+Allow: /family-resort-karjat
+
+Disallow: /top-lake-resort-karjat	
+
+Allow: /sitemap.xml
+Sitemap:https://dahigaonlakeresortkarjat.in/robots.txt
