@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
+import Modal from 'react-bootstrap/Modal';
 import "../CSS/HomePage.css";
 import divider from "../Images/divider.png";
 import { ImSpoonKnife } from 'react-icons/im';
@@ -76,6 +77,16 @@ import { Link } from 'react-router-dom';
 
 
 const Homepage = () => {
+    const [open, setOpen] = useState(false);
+
+    useEffect(() => {
+        setOpen(true);
+        const timer = setTimeout(() => {
+            setOpen(false);
+        }, 60000);
+        return () => clearTimeout(timer);
+    }, []);
+
     return (
         <>
             <MetaTags>
@@ -877,6 +888,15 @@ const Homepage = () => {
                     <ReviewsSwaiper />
                 </div>
             </section>
+
+            <Modal show={open} onHide={() => setOpen(false)} centered>
+                <Modal.Header closeButton className="border-0 pb-0" />
+                <Modal.Body className="pt-1">
+                    <div className='Home-modal-popup'>
+                        <img src={`${process.env.PUBLIC_URL}/dahigaon%20template.jpeg`} alt="resort packages" />
+                    </div>
+                </Modal.Body>
+            </Modal>
 
             <Footer />
 
