@@ -2,7 +2,7 @@ import React from 'react';
 import "../Error Page/ErrorPage.css";
 import { Link } from 'react-router-dom';
 import ErrorIcon from "../../Images/404 image.avif";
-import Logo from "../../Images/Main Logo.jpeg";
+import Logo from "../../Images/Main Logo.webp";
 import NavBar from "../../Components/NavBarComponent"
 import Footer from '../Footer';
 const ErrorPage = () => {

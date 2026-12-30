@@ -4,8 +4,8 @@ import "../CSS/AboutUS.css";
 
 
 // section 2 Images 
-import leftOverlay from "../Images/Banner/rainbow.jpg";
-import bedImage from "../Images/bed Image.jpg";
+import leftOverlay from "../Images/Banner/rainbow.webp";
+import bedImage from "../Images/bed Image.webp";
 
 import { GiSpotedFlower } from 'react-icons/gi';
 import { FaLuggageCart } from 'react-icons/fa';
@@ -18,10 +18,10 @@ import LightSpeed from 'react-reveal/LightSpeed';
 import Slide from 'react-reveal/Slide';
 import Fade from 'react-reveal/Fade';
 
-import ABImage01 from "../Images/Gallery/Gallery 14.jpg";
-import ABImage02 from "../Images/Gallery/Gallery 10.jpg";
-import ABImage03 from "../Images/Gallery/Gallery 28.jpg";
-import ABImage04 from "../Images/Banner/lake.jpg";
+import ABImage01 from "../Images/Gallery/Gallery 14.webp";
+import ABImage02 from "../Images/Gallery/Gallery 10.webp";
+import ABImage03 from "../Images/Gallery/Gallery 28.webp";
+import ABImage04 from "../Images/Banner/lake.webp";
 import { MetaTags } from 'react-meta-tags';
 
 const AboutUsPage = () => {

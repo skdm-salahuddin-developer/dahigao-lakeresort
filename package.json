@@ -24,7 +24,7 @@
   },
   "scripts": {
     "start": "react-scripts start",
-    "build": "node -e \"process.env.CI='false'; require('react-scripts/scripts/build')\"",
+    "build": "node -e \"process.env.CI='false'; process.env.GENERATE_SOURCEMAP='false'; require('react-scripts/scripts/build')\"",
     "generate-sitemap": "node generateSitemap.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"

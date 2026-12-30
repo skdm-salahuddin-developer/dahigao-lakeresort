@@ -15,7 +15,7 @@ body {
 /* ///////////////////////////////////////////// Section 1 ////////////////////////////////////////////////// */
 
 .Home-banner {
-    background: linear-gradient(to right, rgb(0, 0, 0, .4), rgb(0, 0, 0, .5)), url("../Images/Banner/lake.jpg");
+    background: linear-gradient(to right, rgb(0, 0, 0, .4), rgb(0, 0, 0, .5)), url("../Images/Banner/lake.webp");
     /* border: 1px solid red; */
     height: 100vh;
     /* -webkit-background-size: cover; */
@@ -977,7 +977,7 @@ body {
     }
 
     .Home-banner {
-        background: linear-gradient(to right, rgb(0, 0, 0, .4), rgb(0, 0, 0, .5)), url("../Images/Banner/lake.jpg");
+        background: linear-gradient(to right, rgb(0, 0, 0, .4), rgb(0, 0, 0, .5)), url("../Images/Banner/lake.webp");
         /* border: 1px solid red; */
         height: 100vh;
         /* -webkit-background-size: cover; */
@@ -1422,7 +1422,7 @@ body {
 /* ======================================= Folow Section ==================== */
 
 .ourSocialLink {
-    background: linear-gradient(to right, rgb(0, 0, 0, .5), rgb(0, 0, 0, .5)), url("../Images/Banner/IMG_9606.jpg");
+    background: linear-gradient(to right, rgb(0, 0, 0, .5), rgb(0, 0, 0, .5)), url("../Images/Banner/IMG_9606.webp");
     background-size: cover;
     background-position: center center;
     padding: 70px 20px;

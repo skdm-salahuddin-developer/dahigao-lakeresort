@@ -1,7 +1,7 @@
 /* ///////////////////////////////////////////// Section 1 ////////////////////////////////////////////////// */
 
 .ContactUs-banner {
-    background: linear-gradient(to right, rgb(0, 0, 0, .5), rgb(0, 0, 0, .6)), url("../Images/Banner/Banner\ 7.1.jpg");
+    background: linear-gradient(to right, rgb(0, 0, 0, .5), rgb(0, 0, 0, .6)), url("../Images/Banner/Banner\ 7.1.webp");
     height: 100vh;
     -webkit-background-size: cover;
     -moz-background-size: cover;
@@ -179,7 +179,7 @@
 
 @media(max-width:430px) {
     .ContactUs-banner {
-        background: linear-gradient(to right, rgb(0, 0, 0, .5), rgb(0, 0, 0, .6)), url("../Images/SortImages/Untitled-323.jpg");
+        background: linear-gradient(to right, rgb(0, 0, 0, .5), rgb(0, 0, 0, .6)), url("../Images/SortImages/Untitled-323.webp");
         height: 100vh;
         -webkit-background-size: cover;
         -moz-background-size: cover;

@@ -7,11 +7,11 @@ import { MdAir, MdOutlineMonitor } from 'react-icons/md';
 import { GiComputerFan } from 'react-icons/gi';
 
 
-import SingleRoom from "../Images/single Room.jpg";
+import SingleRoom from "../Images/single Room.webp";
 
-import CoupleRoom from "../Images/Couple Room.jpg";
-import FamilyRoom from "../Images/Family Room.jpg";
-import LuxuryRoom from "../Images/luxury room.jpg";
+import CoupleRoom from "../Images/Couple Room.webp";
+import FamilyRoom from "../Images/Family Room.webp";
+import LuxuryRoom from "../Images/luxury room.webp";
 import Footer from "../Components/Footer";
 
 import Slide from 'react-reveal/Slide';
@@ -19,17 +19,17 @@ import Zoom from 'react-reveal/Zoom';
 import LightSpeed from 'react-reveal/LightSpeed';
 import Fade from 'react-reveal/Fade';
 
-import CoupleRoom001 from "../Images/Couple Room 001.jpg";
-import CoupleRoom002 from "../Images/Couple Room 002.jpeg";
+import CoupleRoom001 from "../Images/Couple Room 001.webp";
+import CoupleRoom002 from "../Images/Couple Room 002.webp";
 
-import SingleRoom001 from "../Images/Singel Room 001.jpg";
-import SingleRoom002 from "../Images/Single Room 002.jpg";
+import SingleRoom001 from "../Images/Singel Room 001.webp";
+import SingleRoom002 from "../Images/Single Room 002.webp";
 
-import FamilyRoom001 from "../Images/Family Room 001.jpg";
-import FamilyRoom002 from "../Images/Family Room 002.jpg";
+import FamilyRoom001 from "../Images/Family Room 001.webp";
+import FamilyRoom002 from "../Images/Family Room 002.webp";
 
-import LuxaryRoom001 from "../Images/Luxary Room 001.jpg";
-import LuxaryRoom002 from "../Images/Luxary Room 002.jpg";
+import LuxaryRoom001 from "../Images/Luxary Room 001.webp";
+import LuxaryRoom002 from "../Images/Luxary Room 002.webp";
 
 import { MetaTags } from 'react-meta-tags';
 

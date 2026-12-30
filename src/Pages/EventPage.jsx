@@ -1,12 +1,12 @@
 import React from 'react';
 import "../CSS/Events.css";
 import NavBarComponent from '../Components/NavBarComponent';
-import BachelorParty from "../Images/Bachelor Party.jpg";
-import OfficeParty from "../Images/Company-party.jpg";
-import Birthdayparty from "../Images/Birthday-Party.jpg";
-import WeddingEvents from "../Images/Wedding Events/Wedding Events 04.jpeg"
+import BachelorParty from "../Images/Bachelor Party.webp";
+import OfficeParty from "../Images/Company-party.webp";
+import Birthdayparty from "../Images/Birthday-Party.webp";
+import WeddingEvents from "../Images/Wedding Events/Wedding Events 04.webp"
 import Show from "../Images/section-separator-bottom.png";
-import newyear from "../Images/New Year 2023/New Year 05.jpeg"
+import newyear from "../Images/New Year 2023/New Year 05.webp"
 import Footer from "../Components/Footer";
 
 import Slide from 'react-reveal/Slide';

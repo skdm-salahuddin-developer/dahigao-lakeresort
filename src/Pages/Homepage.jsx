@@ -16,7 +16,7 @@ import ShowImage01 from "../Images/divider.png";
 import { RiWhatsappLine } from 'react-icons/ri';
 
 // section 4 Images 
-import leftOverlay from "../Images/Banner/rainbow.jpg";
+import leftOverlay from "../Images/Banner/rainbow.webp";
 // Section 5 Images 
 import EnjoyFriend1 from "../Images/Activities/Activities rifle.webp";
 import EnjoyFriend2 from "../Images/Activities/Activities Zipline.webp";
@@ -38,7 +38,7 @@ import NetClimbing from "../Images/Activities/NetClimbing.webp";
 import kidsplayground from "../Images/Activities/Rubber tire Stock.webp"
 // Homepage Resturant 
 
-import HomeResturant from "../Images/Banner/Banner 5.jpg";
+import HomeResturant from "../Images/Banner/Banner 5.webp";
 
 
 // swiper 
@@ -68,11 +68,11 @@ import { MetaTags } from 'react-meta-tags';
 
 // 
 
-import ACDormitoryRooms from '../Images/Rooms/AC Dormitory Rooms.jpg';
-import ACDormitoryforGroups from "../Images/Rooms/AC Dormitory for Groups.jpg";
-import FamilyCottageRoom from "../Images/Rooms/Family Cottage Room.jpg";
+import ACDormitoryRooms from '../Images/Rooms/AC Dormitory Rooms.webp';
+import ACDormitoryforGroups from "../Images/Rooms/AC Dormitory for Groups.webp";
+import FamilyCottageRoom from "../Images/Rooms/Family Cottage Room.webp";
 
-import tent from "../Images/New Added/DSCN9886.JPG";
+import tent from "../Images/New Added/DSCN9886.webp";
 import { Link } from 'react-router-dom';
 
 

@@ -1,6 +1,6 @@
 import React from 'react';
 import "../CSS/Footer.css";
-import Logo from "../Images/Main Logo.jpeg";
+import Logo from "../Images/Main Logo.webp";
 import { GrFacebookOption } from 'react-icons/gr';
 import { AiFillInstagram } from 'react-icons/ai';
 import { IoLogoWhatsapp } from 'react-icons/io5';

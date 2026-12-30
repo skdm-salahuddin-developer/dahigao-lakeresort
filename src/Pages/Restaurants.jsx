@@ -4,9 +4,9 @@ import Fade from 'react-reveal/Fade';
 import NavBarComponent from '../Components/NavBarComponent';
 import "../CSS/Restaurants.css";
 
-import offerimage1 from "../Images/Restaurants/offer-image-1.jpg";
-import offerimage2 from "../Images/Restaurants/offer-image-2.jpg";
-import offerimage3 from "../Images/Restaurants/offer-image-3.jpg";
+import offerimage1 from "../Images/Restaurants/offer-image-1.webp";
+import offerimage2 from "../Images/Restaurants/offer-image-2.webp";
+import offerimage3 from "../Images/Restaurants/offer-image-3.webp";
 
 import AnimatedImage01 from "../Images/Restaurants/bg-2.png";
 import AnimatedImage02 from "../Images/Restaurants/bg-1.png";
@@ -27,31 +27,31 @@ import { Autoplay, Pagination, Navigation } from "swiper";
 
 ////////////// DISH /////////////////
 
-import NonvegThali from "../Images/Dish/aradhana.jpg";
-import VegThali from "../Images/Dish/veg Thali.jpg";
-import MisalPav from "../Images/Dish/Misal-pav.jpg";
-import PaneerSeekKabab from "../Images/Dish/Chicken-Seek-Kabab.jpg";
-import harabharakabab from "../Images/Dish/hara-bhara-kabab-recipe-1.jpg";
-import chicken65 from "../Images/Dish/chicken-65.jpg";
-import ProunceDIsh from "../Images/Dish/Prounce DIsh.jpg";
+import NonvegThali from "../Images/Dish/aradhana.webp";
+import VegThali from "../Images/Dish/veg Thali.webp";
+import MisalPav from "../Images/Dish/Misal-pav.webp";
+import PaneerSeekKabab from "../Images/Dish/Chicken-Seek-Kabab.webp";
+import harabharakabab from "../Images/Dish/hara-bhara-kabab-recipe-1.webp";
+import chicken65 from "../Images/Dish/chicken-65.webp";
+import ProunceDIsh from "../Images/Dish/Prounce DIsh.webp";
 import CrabGravy from "../Images/Dish/Singapore-Chilli-Crab_4.webp";
-import VegPulaoRice from "../Images/Dish/Veg Pulao Rice.jpg";
+import VegPulaoRice from "../Images/Dish/Veg Pulao Rice.webp";
 
 import FourDish from "../Images/Dish/AboutUS.png";
 
-import Menu1 from "../Images/Dish/Menu 1.jpg";
-import Menu2 from "../Images/Dish/Menu 2.jpg";
-import Menu3 from "../Images/Dish/Menu 3.jpg";
-import Menu4 from "../Images/Dish/Menu 4.jpg";
-import Menu5 from "../Images/Dish/Menu 5.jpg";
-import Menu6 from "../Images/Dish/Menu 6.jpg";
-import Menu7 from "../Images/Dish/Menu 7.jpg";
+import Menu1 from "../Images/Dish/Menu 1.webp";
+import Menu2 from "../Images/Dish/Menu 2.webp";
+import Menu3 from "../Images/Dish/Menu 3.webp";
+import Menu4 from "../Images/Dish/Menu 4.webp";
+import Menu5 from "../Images/Dish/Menu 5.webp";
+import Menu6 from "../Images/Dish/Menu 6.webp";
+import Menu7 from "../Images/Dish/Menu 7.webp";
 
 import Footer from "../Components/Footer";
 import { MetaTags } from 'react-meta-tags';
 
-import Food01 from "../Images/Food/Food 01.jpeg";
-import Food02 from "../Images/Food/Food 02.jpeg";
+import Food01 from "../Images/Food/Food 01.webp";
+import Food02 from "../Images/Food/Food 02.webp";
 
 const Restaurants = () => {
     return (

@@ -6,7 +6,7 @@ import Navbar from 'react-bootstrap/Navbar';
 import { Link } from 'react-router-dom';
 import $ from "jquery";
 
-import Logo from "../Images/Main Logo.jpeg";
+import Logo from "../Images/Main Logo.webp";
 
 import Button from 'react-bootstrap/Button';
 import Modal from 'react-bootstrap/Modal';
